@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PokeIdle Desk — Suas contas em um só lugar</title>
+  <meta name="description" content="Organize suas contas do PokeIdle em um só painel: categorias, sessões integradas, painel de farming e ferramentas. Para Windows 10 e 11.">
+  <meta name="theme-color" content="#080a18">
+  <link rel="canonical" href="https://kntt9.github.io/pokeidle-desk/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="PokeIdle Desk">
+  <meta property="og:url" content="https://kntt9.github.io/pokeidle-desk/">
+  <meta property="og:title" content="PokeIdle Desk — Suas contas em um só lugar">
+  <meta property="og:description" content="Organize suas contas do PokeIdle em um só painel: categorias, sessões integradas, painel de farming e ferramentas em tempo real.">
+  <meta property="og:image" content="https://kntt9.github.io/pokeidle-desk/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PokeIdle Desk — Suas contas em um só lugar">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PokeIdle Desk — Suas contas em um só lugar">
+  <meta name="twitter:description" content="Organize suas contas do PokeIdle em um só painel: categorias, sessões integradas, painel de farming e ferramentas em tempo real.">
+  <meta name="twitter:image" content="https://kntt9.github.io/pokeidle-desk/assets/og-image.png">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Ícones -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4 20h16"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.8"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.8"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.8"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.8"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2.4"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8"/><path d="m16 7 2.5 2.5"/><path d="m19 4 2 2"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3.5 13.7 8l4.5 1.7-4.5 1.7L12 15.9l-1.7-4.5L5.8 9.7 10.3 8z"/><path d="m18.5 15 .8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/><path d="m5.5 16 .6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6z"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.6 6.4a4 4 0 0 0-5.3 5.3L4 17l3 3 5.3-5.3a4 4 0 0 0 5.3-5.3l-2.5 2.5-2.3-2.3z"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.2a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v16H7.5A2.5 2.5 0 0 0 5 20.5z"/><path d="M5 20.5A2.5 2.5 0 0 1 7.5 18H20v4H7.5A2.5 2.5 0 0 1 5 20.5z"/></symbol>
+    <symbol id="i-calculator" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.2"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h7"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9.5" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.4 11.1a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L20.5 8H6"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.5 13.3 10.9 3.7H4v6.9l9.6 9.6a1.9 1.9 0 0 0 2.7 0l4.2-4.2a1.9 1.9 0 0 0 0-2.7z"/><circle cx="8" cy="8" r="1.3"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.3 12.3 2.5 2.5 4.9-5.1"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.2 5.9-.8z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-12 14z"/><path d="M5 19c3-4.2 6.3-7 10.5-9"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.4"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14l-3.5-3.5"/><path d="M20 16H6l3.5 3.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.4c0 4.2 2.8 7.9 7 9.6 4.2-1.7 7-5.4 7-9.6V6z"/><path d="m9 12 2.2 2.2 4-4.4"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.16 1.18a10.96 10.96 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="topo">
+    <div class="wrap header-inner">
+      <a class="brand" href="#topo" aria-label="PokeIdle Desk — início">
+        <img src="assets/brand-512.png" alt="" width="40" height="40">
+        <span>PokeIdle <strong>Desk</strong></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu">
+        <svg class="icon icon-menu"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close"><use href="#i-close"/></svg>
+      </button>
+
+      <nav class="main-nav" id="menu-principal" aria-label="Principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#telas">Telas</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">Dúvidas</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe">
+          <svg class="icon"><use href="#i-download"/></svg>
+          Baixar
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker"><span class="pixel-dot" aria-hidden="true"></span>Aplicativo para Windows 10 e 11</p>
+          <h1 id="hero-title">Suas contas do PokeIdle em <span class="accent">um só lugar.</span></h1>
+          <p class="lead">O PokeIdle Desk reúne suas contas em um painel só seu. Organize por categorias, abra o jogo em segundos e acompanhe o rendimento de cada conta enquanto joga.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe">
+              <svg class="icon"><use href="#i-download"/></svg>
+              Baixar para Windows
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#telas">
+              Ver as telas
+              <svg class="icon"><use href="#i-arrow-down"/></svg>
+            </a>
+          </div>
+          <p class="hero-note">
+            <svg class="icon"><use href="#i-key"/></svg>
+            O download é gratuito. O acesso é liberado com uma chave de ativação.
+          </p>
+        </div>
+
+        <div class="hero-stage">
+          <div class="stage-glow" aria-hidden="true"></div>
+          <figure class="app-window app-window--hero">
+            <div class="window-bar" aria-hidden="true">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="window-title"><img src="assets/favicon-32.png" alt="">PokeIdle Desk — Todas as contas</span>
+              <span class="window-grip"></span>
+            </div>
+            <div class="window-screen">
+              <img src="assets/screens/dashboard.webp" width="1180" height="846" alt="Tela do PokeIdle Desk mostrando cartões das contas, categorias e o botão para abrir todas as sessões do jogo." fetchpriority="high">
+            </div>
+          </figure>
+
+          <div class="float-card float-card--farm" aria-hidden="true">
+            <span class="float-icon float-icon--mint"><svg class="icon"><use href="#i-pulse"/></svg></span>
+            <span class="float-text"><span>Painel de farming</span><strong>12 contas no jogo agora</strong></span>
+          </div>
+
+          <div class="float-card float-card--key" aria-hidden="true">
+            <span class="float-icon float-icon--lilac"><svg class="icon"><use href="#i-key"/></svg></span>
+            <span class="float-text"><span>Ativação por chave</span><strong>Licença na sua conta</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="section" id="recursos" aria-labelledby="recursos-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker"><span class="pixel-dot" aria-hidden="true"></span>Recursos</p>
+          <h2 id="recursos-title">Um painel feito para quem joga com várias contas.</h2>
+          <p class="section-lead">Do dia a dia do farm à organização das contas, o Desk junta em uma tela o que hoje você faz em várias abas.</p>
+        </div>
+
+        <div class="bento">
+          <article class="feature feature--farm">
+            <span class="feature-icon"><svg class="icon"><use href="#i-pulse"/></svg></span>
+            <h3>Acompanhe o farm em tempo real</h3>
+            <p>Ouro por hora, XP por hora, saldo e consumo de CPU e RAM de cada conta, com visão da sessão atual e das últimas 24 horas.</p>
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><span></span>Painel de farming</div>
+              <img src="assets/screens/farming.webp" width="1094" height="701" alt="Painel de farming do PokeIdle Desk com linhas por conta mostrando ouro por hora, XP por hora, saldo e uso de CPU e RAM." loading="lazy">
+            </figure>
+          </article>
+
+          <article class="feature feature--look">
+            <span class="feature-icon"><svg class="icon"><use href="#i-sparkles"/></svg></span>
+            <h3>Cada conta com a sua cara</h3>
+            <p>Escolha avatar, cor e fundo do cartão em pixel art. Ícones, favoritos e categorias deixam cada conta fácil de reconhecer de longe.</p>
+            <figure class="shot shot--editor">
+              <div class="shot-bar" aria-hidden="true"><span></span>Editar conta</div>
+              <img src="assets/screens/editor.webp" width="474" height="794" alt="Tela de editar conta com grade de avatares em pixel art, cores e fundos de cartão." loading="lazy">
+            </figure>
+          </article>
+
+          <article class="feature feature--cats">
+            <span class="feature-icon feature-icon--pink"><svg class="icon"><use href="#i-grid"/></svg></span>
+            <h3>Categorias e favoritos</h3>
+            <p>Crie categorias como Principal, Farm, Eventos e Trocas. Arraste os cartões entre grupos, marque favoritos e ache qualquer conta pela busca.</p>
+            <ul class="tag-cloud" aria-label="Exemplos de categorias">
+              <li><svg class="icon"><use href="#i-star"/></svg>Principal</li>
+              <li><svg class="icon"><use href="#i-leaf"/></svg>Farm</li>
+              <li><svg class="icon"><use href="#i-calendar"/></svg>Eventos</li>
+              <li><svg class="icon"><use href="#i-swap"/></svg>Trocas</li>
+              <li class="tag-new">+ Nova categoria</li>
+            </ul>
+          </article>
+
+          <article class="feature feature--sessions">
+            <span class="feature-icon feature-icon--cyan"><svg class="icon"><use href="#i-monitor"/></svg></span>
+            <h3>Sessões integradas</h3>
+            <p>Abra o PokeIdle dentro do Desk com o navegador integrado ou Chrome. Escolha janelas individuais ou visão em grade e alterne entre elas sem sair do painel.</p>
+            <ul class="tag-cloud" aria-label="Modos de sessão">
+              <li class="is-on"><svg class="icon"><use href="#i-monitor"/></svg>Integrado</li>
+              <li>Chrome</li>
+              <li><svg class="icon"><use href="#i-grid"/></svg>Em grade</li>
+              <li>Janela única</li>
+            </ul>
+          </article>
+
+          <article class="feature feature--license">
+            <span class="feature-icon feature-icon--amber"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <h3>Licença e conta</h3>
+            <p>Entre com usuário, senha e sua key de ativação. As contas e preferências ficam salvas no seu PC, e as sessões integradas podem ser encerradas ao sair.</p>
+            <div class="license-pill" aria-hidden="true">
+              <span class="license-dots"><i></i><i></i><i></i><i></i></span>
+              <span>chave de ativação</span>
+            </div>
+          </article>
+
+          <article class="feature feature--tools">
+            <div class="tools-copy">
+              <span class="feature-icon"><svg class="icon"><use href="#i-tools"/></svg></span>
+              <h3>Ferramentas de consulta a um clique</h3>
+              <p>O acesso rápido abre as ferramentas que você mais usa sem largar o painel. Tudo na mesma janela, sem precisar decorar atalhos.</p>
+            </div>
+            <ul class="tool-grid" aria-label="Ferramentas de consulta">
+              <li><span><svg class="icon"><use href="#i-map-pin"/></svg></span>Onde caçar</li>
+              <li><span><svg class="icon"><use href="#i-book"/></svg></span>Pokédex</li>
+              <li><span><svg class="icon"><use href="#i-calculator"/></svg></span>Calculadora de XP</li>
+              <li><span><svg class="icon"><use href="#i-cart"/></svg></span>Mercado</li>
+              <li><span><svg class="icon"><use href="#i-tag"/></svg></span>Precificar</li>
+              <li><span><svg class="icon"><use href="#i-check-circle"/></svg></span>Vale a pena?</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TELAS -->
+    <section class="section section--screens" id="telas" aria-labelledby="telas-title">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="kicker"><span class="pixel-dot" aria-hidden="true"></span>Telas</p>
+            <h2 id="telas-title">Por dentro do Desk.</h2>
+            <p class="section-lead">Telas reais do aplicativo. Clique em qualquer uma para ampliar.</p>
+          </div>
+          <div class="rail-controls" aria-label="Navegação das telas">
+            <button type="button" class="rail-btn" id="rail-prev" aria-label="Tela anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+            <button type="button" class="rail-btn" id="rail-next" aria-label="Próxima tela"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap rail-wrap">
+        <ul class="rail" id="screen-rail" tabindex="0" aria-label="Galeria de telas do PokeIdle Desk">
+          <li>
+            <button type="button" class="rail-card" data-title="Todas as contas" data-desc="Visão geral com status das sessões, categorias e cartões de cada conta.">
+              <span class="rail-frame"><img src="assets/screens/dashboard.webp" width="1180" height="846" alt="Todas as contas" loading="lazy"></span>
+              <span class="rail-caption"><strong>Todas as contas</strong><span>Visão geral com status das sessões, categorias e cartões de cada conta.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="rail-card" data-title="Painel de farming" data-desc="Rendimento de cada conta em tempo real, com ouro/h, XP/h, saldo e uso do PC.">
+              <span class="rail-frame"><img src="assets/screens/farming.webp" width="1094" height="701" alt="Painel de farming" loading="lazy"></span>
+              <span class="rail-caption"><strong>Painel de farming</strong><span>Rendimento de cada conta em tempo real, com ouro/h, XP/h, saldo e uso do PC.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="rail-card" data-title="Categorias" data-desc="Agrupe contas por Principal, Farm, Eventos e Trocas — e crie suas próprias categorias.">
+              <span class="rail-frame"><img src="assets/screens/categories.webp" width="1164" height="807" alt="Categorias" loading="lazy"></span>
+              <span class="rail-caption"><strong>Categorias</strong><span>Agrupe contas por Principal, Farm, Eventos e Trocas — e crie suas próprias categorias.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="rail-card" data-title="Onde caçar" data-desc="Guia e ferramentas integrados ao Desk para consultar enquanto joga.">
+              <span class="rail-frame"><img src="assets/screens/guide.webp" width="1164" height="807" alt="Onde caçar" loading="lazy"></span>
+              <span class="rail-caption"><strong>Onde caçar</strong><span>Guia e ferramentas integrados ao Desk para consultar enquanto joga.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="rail-card" data-title="Configurações" data-desc="Navegador, bandeja, alertas e desempenho: ajuste o Desk do seu jeito.">
+              <span class="rail-frame"><img src="assets/screens/settings.webp" width="1164" height="807" alt="Configurações" loading="lazy"></span>
+              <span class="rail-caption"><strong>Configurações</strong><span>Navegador, bandeja, alertas e desempenho: ajuste o Desk do seu jeito.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="rail-card rail-card--portrait" data-title="Editar conta" data-desc="Avatar, cor, ícone e fundo do cartão em pixel art para identificar cada conta.">
+              <span class="rail-frame"><img src="assets/screens/editor.webp" width="474" height="794" alt="Editar conta" loading="lazy"></span>
+              <span class="rail-caption"><strong>Editar conta</strong><span>Avatar, cor, ícone e fundo do cartão em pixel art para identificar cada conta.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="rail-card" data-title="Entrar no Desk" data-desc="Acesso com usuário, senha e key de ativação — com opção de lembrar este PC.">
+              <span class="rail-frame"><img src="assets/screens/access.webp" width="844" height="531" alt="Entrar no Desk" loading="lazy"></span>
+              <span class="rail-caption"><strong>Entrar no Desk</strong><span>Acesso com usuário, senha e key de ativação — com opção de lembrar este PC.</span></span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section" id="como-funciona" aria-labelledby="como-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker"><span class="pixel-dot" aria-hidden="true"></span>Como funciona</p>
+          <h2 id="como-title">Do download à primeira conta em três passos.</h2>
+          <p class="section-lead">Sem instalação complicada: baixe o executável, ative com a sua chave e monte o painel.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Baixe o app</h3>
+            <p>Baixe o <strong>PokeIdleDesk.exe</strong> e abra no seu PC com Windows 10 ou 11. Não precisa de instalador.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Ative com sua key</h3>
+            <p>Na tela de acesso, informe seu usuário, senha e a chave de ativação. Se ainda não tem conta do Desk, crie na hora.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Monte seu painel</h3>
+            <p>Adicione suas contas, crie categorias, escolha os cartões e abra o jogo com um clique — ou todas de uma vez.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PLANOS -->
+    <section class="section section--plans" id="planos" aria-labelledby="planos-title">
+      <div class="wrap">
+        <!-- PLANOS: quando os planos e valores forem definidos, troque este painel por cartões de plano (ex.: Básico, Pro, Premium) com preço e botão de compra. -->
+        <div class="plans-panel">
+          <div class="plans-copy">
+            <p class="kicker"><span class="pixel-dot" aria-hidden="true"></span>Planos</p>
+            <h2 id="planos-title">Planos a caminho.</h2>
+            <p>Estamos definindo os planos do PokeIdle Desk. Os valores e detalhes de cada plano serão divulgados aqui assim que estiverem fechados.</p>
+            <p>Já tem uma chave de ativação? Baixe o app e comece agora mesmo.</p>
+            <div class="plans-actions">
+              <a class="btn btn-primary" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe">
+                <svg class="icon"><use href="#i-download"/></svg>
+                Baixar para Windows
+              </a>
+              <a class="btn btn-ghost" href="#como-funciona">Como ativar</a>
+            </div>
+          </div>
+
+          <div class="key-card" aria-hidden="true">
+            <div class="key-card-top">
+              <img src="assets/brand-512.png" alt="" width="40" height="40">
+              <span class="key-soon">Em breve</span>
+            </div>
+            <span class="key-glyph"><svg class="icon"><use href="#i-key"/></svg></span>
+            <div class="key-slot"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="key-label">Chave de ativação</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="section-head faq-head">
+          <p class="kicker"><span class="pixel-dot" aria-hidden="true"></span>Dúvidas</p>
+          <h2 id="faq-title">Perguntas frequentes.</h2>
+          <p class="section-lead">Não achou o que procurava? Fale com o administrador do PokeIdle Desk.</p>
+        </div>
+
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>O PokeIdle Desk é gratuito?<svg class="icon"><use href="#i-chevron-down"/></svg></summary>
+            <p>O download é gratuito, mas o uso do app exige uma chave de ativação válida. Os planos e valores serão divulgados em breve.</p>
+          </details>
+          <details name="faq">
+            <summary>Como consigo uma chave de ativação?<svg class="icon"><use href="#i-chevron-down"/></svg></summary>
+            <p>As chaves são emitidas pelo administrador do PokeIdle Desk e ficam vinculadas à sua conta. Fale com o administrador para adquirir a sua.</p>
+          </details>
+          <details name="faq">
+            <summary>Preciso ter uma conta no Desk?<svg class="icon"><use href="#i-chevron-down"/></svg></summary>
+            <p>Sim. No acesso você informa usuário, senha e a key. Se ainda não tem conta, use a opção <strong>Criar conta</strong> na tela de acesso.</p>
+          </details>
+          <details name="faq">
+            <summary>Quais são os requisitos do PC?<svg class="icon"><use href="#i-chevron-down"/></svg></summary>
+            <p>Windows 10 ou 11, 64 bits. O app usa o navegador integrado (WebView2) para abrir o PokeIdle dentro do Desk, então não é preciso instalar nada além do executável.</p>
+          </details>
+          <details name="faq">
+            <summary>Onde ficam salvas minhas contas e configurações?<svg class="icon"><use href="#i-chevron-down"/></svg></summary>
+            <p>As contas, categorias e preferências ficam salvas no seu computador, na pasta do app. Cada conta mantém o próprio perfil de navegação para guardar o login do jogo.</p>
+          </details>
+          <details name="faq">
+            <summary>Consigo abrir várias contas ao mesmo tempo?<svg class="icon"><use href="#i-chevron-down"/></svg></summary>
+            <p>Sim. O Desk abre as sessões em janelas individuais ou em grade, e o painel de farming acompanha as contas abertas em tempo real. A quantidade de janelas disponíveis depende do seu plano.</p>
+          </details>
+          <details name="faq">
+            <summary>O PokeIdle Desk é oficial?<svg class="icon"><use href="#i-chevron-down"/></svg></summary>
+            <p>Não. O PokeIdle Desk é um aplicativo independente, sem vínculo com o PokeIdle, Nintendo, Game Freak ou The Pokémon Company.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="final-cta" id="baixar" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="cta-panel">
+          <div class="cta-bg" aria-hidden="true"></div>
+          <p class="kicker"><span class="pixel-dot" aria-hidden="true"></span>Download</p>
+          <h2 id="cta-title">Pronto para colocar suas contas em ordem?</h2>
+          <p>Baixe o PokeIdle Desk para Windows e ative com a sua chave de licença.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-lg" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe">
+              <svg class="icon"><use href="#i-download"/></svg>
+              Baixar para Windows
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#planos">Ver planos</a>
+          </div>
+          <p class="cta-note">Para Windows 10 e 11, em um executável único. Atualizações publicadas na página de releases.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#topo" aria-label="PokeIdle Desk — início">
+          <img src="assets/brand-512.png" alt="" width="40" height="40">
+          <span>PokeIdle <strong>Desk</strong></span>
+        </a>
+        <p>Suas contas em um só lugar. Um painel para Windows feito para quem joga PokeIdle.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Navegar">
+        <h2>Navegar</h2>
+        <ul>
+          <li><a href="#recursos">Recursos</a></li>
+          <li><a href="#telas">Telas</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#planos">Planos</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Download e projeto">
+        <h2>Download</h2>
+        <ul>
+          <li><a href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe">Baixar para Windows</a></li>
+          <li><a href="https://github.com/Kntt9/pokeidle-desk/releases">Todas as versões</a></li>
+          <li>
+            <a href="https://github.com/Kntt9/pokeidle-desk">
+              <svg class="icon"><use href="#i-github"/></svg>
+              GitHub do projeto
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>© <span id="ano">2026</span> PokeIdle Desk. Todos os direitos reservados.</p>
+      <p class="footer-disclaimer">PokeIdle Desk é um aplicativo independente e não é afiliado ao PokeIdle, Nintendo, Game Freak ou The Pokémon Company. Pokémon e marcas relacionadas pertencem aos seus respectivos donos.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-inner">
+      <div class="lightbox-head">
+        <div>
+          <h2 id="lightbox-title">Tela</h2>
+          <p id="lightbox-desc"></p>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar imagem ampliada"><svg class="icon"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" aria-label="Tela anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-nav lightbox-nav--next" id="lightbox-next" aria-label="Próxima tela"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
