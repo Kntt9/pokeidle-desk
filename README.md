@@ -1,50 +1,31 @@
-# PokeIdle Desk — site oficial
+# PokeIdle Desk
 
-Landing page do **PokeIdle Desk**, publicada de graça no GitHub Pages:
+[Ver o site](https://kntt9.github.io/pokeidle-desk/) · [Releases para Windows](https://github.com/Kntt9/pokeidle-desk/releases)
 
-**https://kntt9.github.io/pokeidle-desk/**
+Site estático em português do PokeIdle Desk. Abra `index.html` no navegador para testar. HTML, CSS, JavaScript, fontes e imagens ficam no repositório. O GitHub Pages publica a raiz da branch `main` sem etapa de compilação.
 
 ## Estrutura
 
-```
-index.html          página completa (conteúdo em português)
-styles.css          estilos, responsivo e animações
-script.js           menu mobile, carrossel de telas e lightbox
-assets/
-  brand-512.png     ícone / marca
-  favicon-*.png     ícones do navegador
-  og-image.png      imagem de compartilhamento (1200x630)
-  screens/*.webp    prints reais do app (otimizados)
-```
+- `index.html` contém textos, ícones SVG, atalhos de download, galeria, instruções, planos e perguntas frequentes.
+- `styles.css` define as cores e fontes, o enquadramento responsivo da paisagem e os estados dos controles.
+- `script.js` controla o menu móvel, a galeria, a ampliação e os atalhos de teclado.
+- `assets/lago.webp` é a paisagem do Desk. As capturas estão em `assets/screens/`. Confira se as imagens novas não mostram dados pessoais, logins ou chaves.
+- `assets/fonts/` contém Sora e DM Sans em WOFF2 com as respectivas licenças. A imagem de compartilhamento fica em `assets/og-image.png`.
 
-Site estático puro: não precisa de build nem de dependências. Para rodar localmente, abra `index.html` ou use qualquer servidor estático (ex.: `npx serve`).
+## Atualizações do aplicativo
 
-## Download
+1. Publique uma release estável com o arquivo do usuário chamado exatamente `PokeIdleDesk.exe`. Mantenha o painel de administração e os dados locais fora do repositório e das releases.
+2. Confira o [download da versão mais recente](https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe). Os botões usam esse endereço permanente.
+3. Atualize o número visível em `.version` no `index.html` e revise recursos e capturas de acordo com a versão pública.
+4. Quando os preços e o canal de solicitação de chave forem definidos, atualize `#planos` e `#faq`.
 
-O botão **Baixar para Windows** aponta para o link permanente da última release:
+## Galeria
 
-```
-https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe
-```
+Cada botão com `role="tab"` informa o arquivo, o título e a descrição em `data-src`, `data-title` e `data-desc`. Ao reordenar as telas, ajuste os índices `data-screen` dos cartões de recursos, começando em zero. Mantenha a primeira imagem, a legenda e o contador inicial de `#panel` em sincronia com a primeira aba.
 
-Para publicar uma atualização do app, crie uma nova release no GitHub e anexe o arquivo com o nome exato `PokeIdleDesk.exe`. O link do site continua o mesmo e passa a entregar a versão mais recente.
+## Antes de publicar
 
-## Planos
-
-Os planos e valores ainda estão em definição. A seção **Planos** (`#planos` no `index.html`) mostra um painel "Planos a caminho" e uma chave de ativação ilustrativa. Quando os planos forem fechados, substitua o bloco `.plans-panel` por cartões de plano (há um comentário `<!-- PLANOS: ... -->` marcando o trecho).
-
-## Como atualizar o site
-
-```powershell
-git add .
-git commit -m "Atualiza o site"
-git push
-```
-
-O GitHub Pages publica automaticamente a cada push na branch `main` (leva cerca de 1 minuto).
-
-## Observações
-
-- O texto do site fala em ativação por chave de licença e planos em breve, sem inventar preços.
-- O `PokeIdleAdmin.exe` não é divulgado no site; apenas o app do usuário.
-- O rodapé traz um aviso de que o PokeIdle Desk é um aplicativo independente, sem vínculo com PokeIdle, Nintendo, Game Freak ou The Pokémon Company.
+- Confira os botões de download, o menu móvel, os links internos e as perguntas frequentes.
+- Abra cada aba da galeria, use as setas do teclado, Home e End, amplie uma captura e feche com Esc.
+- Teste larguras de celular, tablet e desktop. No celular, a faixa de abas pode rolar na horizontal e a página deve caber na tela.
+- Revise `git diff --check` e `git status`. Envie apenas os arquivos públicos do site para `main` e confirme a atualização no GitHub Pages.

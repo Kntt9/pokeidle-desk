@@ -1,165 +1,92 @@
-(() => {
-  'use strict';
+const toggle = document.querySelector('#toggle');
+const menu = document.querySelector('#menu');
 
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+function setMenu(open) {
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  menu.classList.toggle('open', open);
+}
 
-  /* ---------- Header ---------- */
+toggle.addEventListener('click', event => {
+  setMenu(!menu.classList.contains('open'));
+  if (event.detail === 0 && menu.classList.contains('open')) menu.querySelector('a').focus();
+});
+document.addEventListener('click', event => {
+  if (!toggle.contains(event.target)) setMenu(false);
+});
+document.addEventListener('focusin', event => {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) setMenu(false);
+});
+matchMedia('(max-width: 960px)').addEventListener('change', () => setMenu(false));
 
-  const header = document.querySelector('.site-header');
-  const onScroll = () => {
-    if (!header) return;
-    header.classList.toggle('is-scrolled', window.scrollY > 8);
-  };
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+const strip = document.querySelector('.tabs');
+const panel = document.querySelector('#panel');
+const shot = document.querySelector('#shot');
+const dialog = document.querySelector('dialog');
+const full = document.querySelector('#full');
+let current = 0;
 
-  /* ---------- Mobile nav ---------- */
+function showFull() {
+  full.src = shot.src;
+  full.alt = shot.alt;
+  document.querySelector('#full-title').textContent = shot.alt;
+}
 
-  const navToggle = document.querySelector('.nav-toggle');
-  const nav = document.getElementById('menu-principal');
+function selectScreen(index) {
+  current = (index + tabs.length) % tabs.length;
+  const selected = tabs[current];
+  tabs.forEach(tab => {
+    tab.setAttribute('aria-selected', String(tab === selected));
+    tab.tabIndex = tab === selected ? 0 : -1;
+  });
+  // Só a faixa das abas deve rolar quando a imagem mudar.
+  const left = selected.getBoundingClientRect().left - strip.getBoundingClientRect().left;
+  strip.scrollLeft += left - (strip.clientWidth - selected.offsetWidth) / 2;
+  panel.setAttribute('aria-labelledby', selected.id);
+  const { title, desc, src } = selected.dataset;
+  shot.src = src;
+  shot.alt = title;
+  document.querySelector('#caption').textContent = title;
+  document.querySelector('#explain').textContent = desc;
+  document.querySelector('#counter').textContent = (current + 1) + ' / ' + tabs.length;
+  if (dialog.open) showFull();
+}
 
-  const setNav = (open) => {
-    if (!header || !navToggle) return;
-    header.classList.toggle('nav-open', open);
-    navToggle.setAttribute('aria-expanded', String(open));
-    navToggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
-  };
+tabs.forEach((tab, index) => tab.addEventListener('click', () => selectScreen(index)));
+document.querySelectorAll('[data-screen]').forEach(link => {
+  link.addEventListener('click', () => selectScreen(Number(link.dataset.screen)));
+});
+document.querySelectorAll('[data-step]').forEach(button => {
+  button.addEventListener('click', () => selectScreen(current + Number(button.dataset.step)));
+});
 
-  if (navToggle && nav) {
-    navToggle.addEventListener('click', () => {
-      setNav(!header.classList.contains('nav-open'));
-    });
-
-    nav.addEventListener('click', (event) => {
-      if (event.target.closest('a')) setNav(false);
-    });
-
-    document.addEventListener('click', (event) => {
-      if (!header.classList.contains('nav-open')) return;
-      if (!event.target.closest('.site-header')) setNav(false);
-    });
-
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && header.classList.contains('nav-open')) {
-        setNav(false);
-        navToggle.focus();
-      }
-    });
-
-    window.addEventListener('resize', () => {
-      if (window.innerWidth > 960) setNav(false);
-    });
+document.querySelector('.preview').addEventListener('click', () => {
+  showFull();
+  dialog.showModal();
+});
+document.querySelector('#close').addEventListener('click', () => dialog.close());
+dialog.addEventListener('click', event => {
+  if (event.target === dialog) dialog.close();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.classList.contains('open')) {
+    setMenu(false);
+    toggle.focus();
+    return;
   }
-
-  /* ---------- Screens rail ---------- */
-
-  const rail = document.getElementById('screen-rail');
-  const railPrev = document.getElementById('rail-prev');
-  const railNext = document.getElementById('rail-next');
-
-  if (rail && railPrev && railNext) {
-    const gap = () => parseFloat(getComputedStyle(rail).columnGap) || 20;
-    const step = () => {
-      const first = rail.querySelector('li');
-      return (first ? first.getBoundingClientRect().width : 400) + gap();
-    };
-
-    const updateRail = () => {
-      const max = rail.scrollWidth - rail.clientWidth - 2;
-      railPrev.disabled = rail.scrollLeft <= 2;
-      railNext.disabled = rail.scrollLeft >= max;
-    };
-
-    const scrollRail = (direction) => {
-      rail.scrollBy({
-        left: direction * step(),
-        behavior: reduceMotion.matches ? 'auto' : 'smooth',
-      });
-    };
-
-    railPrev.addEventListener('click', () => scrollRail(-1));
-    railNext.addEventListener('click', () => scrollRail(1));
-
-    let ticking = false;
-    rail.addEventListener(
-      'scroll',
-      () => {
-        if (ticking) return;
-        ticking = true;
-        window.requestAnimationFrame(() => {
-          updateRail();
-          ticking = false;
-        });
-      },
-      { passive: true }
-    );
-    window.addEventListener('resize', updateRail);
-    updateRail();
+  const inTabs = strip.contains(event.target);
+  if (!inTabs && !dialog.open && !panel.contains(event.target)) return;
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  switch (event.key) {
+    case 'ArrowLeft': selectScreen(current - 1); break;
+    case 'ArrowRight': selectScreen(current + 1); break;
+    case 'Home': selectScreen(0); break;
+    case 'End': selectScreen(tabs.length - 1); break;
+    default: return;
   }
+  event.preventDefault();
+  if (inTabs) tabs[current].focus({ preventScroll: true });
+});
 
-  /* ---------- Lightbox ---------- */
-
-  const dialog = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightbox-img');
-  const lightboxTitle = document.getElementById('lightbox-title');
-  const lightboxDesc = document.getElementById('lightbox-desc');
-  const lightboxClose = document.getElementById('lightbox-close');
-  const lightboxPrev = document.getElementById('lightbox-prev');
-  const lightboxNext = document.getElementById('lightbox-next');
-  const cards = Array.from(document.querySelectorAll('.rail-card'));
-
-  if (dialog && lightboxImg && cards.length) {
-    let current = 0;
-
-    const showSlide = (index) => {
-      current = (index + cards.length) % cards.length;
-      const card = cards[current];
-      const source = card.querySelector('img');
-      lightboxImg.src = source ? source.getAttribute('src') : '';
-      lightboxImg.alt = source ? source.alt : '';
-      lightboxTitle.textContent = card.dataset.title || '';
-      lightboxDesc.textContent = card.dataset.desc || '';
-    };
-
-    const openLightbox = (index) => {
-      showSlide(index);
-      document.body.classList.add('lightbox-open');
-      if (typeof dialog.showModal === 'function') {
-        dialog.showModal();
-      } else {
-        dialog.setAttribute('open', '');
-      }
-    };
-
-    cards.forEach((card, index) => {
-      card.addEventListener('click', () => openLightbox(index));
-    });
-
-    lightboxClose.addEventListener('click', () => dialog.close());
-    lightboxPrev.addEventListener('click', () => showSlide(current - 1));
-    lightboxNext.addEventListener('click', () => showSlide(current + 1));
-
-    dialog.addEventListener('click', (event) => {
-      if (event.target === dialog) dialog.close();
-    });
-
-    dialog.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowLeft') {
-        event.preventDefault();
-        showSlide(current - 1);
-      } else if (event.key === 'ArrowRight') {
-        event.preventDefault();
-        showSlide(current + 1);
-      }
-    });
-
-    dialog.addEventListener('close', () => {
-      document.body.classList.remove('lightbox-open');
-    });
-  }
-
-  /* ---------- Footer year ---------- */
-
-  const year = document.getElementById('ano');
-  if (year) year.textContent = String(new Date().getFullYear());
-})();
+document.querySelector('#ano').textContent = new Date().getFullYear();
