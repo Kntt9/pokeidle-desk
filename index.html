@@ -70,9 +70,9 @@
   <main id="conteudo">
     <section class="hero" aria-labelledby="titulo">
       <div class="wrap">
-        <div class="version"><a href="https://github.com/Kntt9/pokeidle-desk/releases/latest">Versão 1.0.0</a> Windows 10 e 11 · 64 bits</div>
+        <div class="version"><a href="https://github.com/Kntt9/pokeidle-desk/releases/tag/v2.0.1">Versão 2.0.1</a> Windows 10 e 11 · 64 bits</div>
         <h1 id="titulo">Gerencie suas<br><em>contas do PokeIdle</em></h1>
-        <p>Abra várias contas lado a lado e compare os ganhos de ouro e XP por hora de cada uma.</p>
+        <p>Abra suas contas lado a lado e compare os ganhos de ouro e XP por hora. No modo Integrado, o /hunt já vem ativo em todas elas.</p>
         <div class="actions">
           <a class="btn primary" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg>Baixar para Windows</a>
           <a class="btn secondary" href="#telas">Ver telas <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
@@ -98,7 +98,7 @@
           data-title="Personalização" data-desc="Escolha o avatar, a cor e o fundo de cada cartão."
           data-src="assets/screens/editor.webp"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>Aparência</button>
         <button id="tab-settings" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
-          data-title="Configurações" data-desc="Escolha entre o navegador integrado e o Chrome para as próximas sessões."
+          data-title="Configurações" data-desc="Ajuste o limite de FPS e o consumo de memória das sessões em segundo plano."
           data-src="assets/screens/settings.webp"><svg class="icon" aria-hidden="true"><use href="#i-tools"/></svg>Ajustes</button>
         <button id="tab-access" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
           data-title="Acesso ao Desk" data-desc="Entre com seu usuário do Desk ou selecione “Criar conta” no primeiro acesso."
@@ -106,7 +106,7 @@
       </div>
       <figure id="panel" role="tabpanel" aria-labelledby="tab-dashboard">
         <button class="preview" aria-label="Ampliar tela">
-          <img id="shot" src="assets/screens/dashboard.webp" width="1180" height="846" alt="Todas as contas">
+          <img id="shot" src="assets/screens/dashboard.webp" width="1400" height="860" alt="Todas as contas">
           <span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Ampliar</span>
         </button>
         <figcaption>
@@ -139,8 +139,8 @@
         </a>
         <a href="#telas" data-screen="3">
           <span><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
-          <h3>Guia integrado</h3>
-          <p>Consulte a Pokédex, encontre áreas de caça para sua equipe e calcule quanto falta para subir de nível.</p>
+          <h3>Guia de caça e /hunt</h3>
+          <p>O /hunt sugere onde caçar dentro do jogo. No guia, consulte a Pokédex e calcule quanto falta para subir de nível.</p>
           <small>Ver tela <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></small>
         </a>
         <a href="#telas" data-screen="4">
@@ -165,7 +165,7 @@
           <ol>
             <li><h3>Baixe o PokeIdle Desk</h3><p>Abra o arquivo PokeIdleDesk.exe no Windows. Não é preciso instalar o aplicativo.</p></li>
             <li><h3>Ative sua conta do Desk</h3><p>Selecione “Criar conta” e informe a chave de ativação. Se já tem cadastro, use seu usuário e senha do Desk.</p></li>
-            <li><h3>Entre no PokeIdle</h3><p>Clique em “Nova conta”, dê um nome ao cartão e salve. Clique em “Abrir” e faça login no jogo. Repita para cada conta.</p></li>
+            <li><h3>Entre no PokeIdle</h3><p>Com o modo “Integrado” selecionado, crie um cartão em “Nova conta”. Clique em “Abrir” e entre no jogo. O Desk ativa o /hunt automaticamente.</p></li>
           </ol>
         </div>
         <div id="planos">
@@ -196,6 +196,14 @@
         <details>
           <summary>Quais são os requisitos para Windows?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
           <p>Windows 10 ou 11 de 64 bits. As sessões integradas usam o Microsoft Edge WebView2 Runtime. O Desk também oferece a opção de abrir o jogo no Chrome.</p>
+        </details>
+        <details>
+          <summary>Preciso instalar o /hunt?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>No modo Integrado, o Desk ativa o /hunt ao abrir cada conta, inclusive as que você já tinha. Para conferir, clique nos três pontos da sessão e abra “Extensões”. Se precisar, clique em “Reparar” para reinstalar e recarregar o jogo. No Chrome externo, clique com o botão direito no cartão, escolha “Instalar /hunt no Chrome” e confirme na <a href="https://chromewebstore.google.com/detail/hunt-for-pokeidle/mhnplloljgchpfpcpbhmcokmnefodjnh">Chrome Web Store</a>.</p>
+        </details>
+        <details>
+          <summary>Onde encontro o chat?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>O botão “Chat” fica na barra superior do Desk. Abra o canal geral ou escolha um participante para enviar uma mensagem privada. Se você ainda usa a versão 1.0.0, encerre o Desk na bandeja do Windows e abra a versão atual.</p>
         </details>
         <details>
           <summary>A atualização mantém minhas contas?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
