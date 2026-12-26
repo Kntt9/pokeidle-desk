@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PokeIdle Desk — Suas contas em um só lugar</title>
-  <meta name="description" content="Organize suas contas do PokeIdle em um só painel com categorias, sessões integradas, painel de farming e ferramentas. Para Windows 10 e 11.">
+  <title>PokeIdle Desk — Gerenciador de contas para Windows</title>
+  <meta name="description" content="Abra suas contas do PokeIdle lado a lado no Windows. Compare ouro e XP por hora, consulte o guia de caça e acompanhe cada sessão.">
   <meta name="theme-color" content="#090a14">
   <link rel="canonical" href="https://kntt9.github.io/pokeidle-desk/">
 
@@ -12,15 +12,15 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="PokeIdle Desk">
   <meta property="og:url" content="https://kntt9.github.io/pokeidle-desk/">
-  <meta property="og:title" content="PokeIdle Desk — Suas contas em um só lugar">
-  <meta property="og:description" content="Organize suas contas do PokeIdle em um só painel com categorias, sessões integradas, painel de farming e ferramentas em tempo real.">
+  <meta property="og:title" content="PokeIdle Desk — Gerenciador de contas para Windows">
+  <meta property="og:description" content="Abra suas contas do PokeIdle lado a lado no Windows. Compare ouro e XP por hora, consulte o guia de caça e acompanhe cada sessão.">
   <meta property="og:image" content="https://kntt9.github.io/pokeidle-desk/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PokeIdle Desk — Suas contas em um só lugar">
+  <meta property="og:image:alt" content="PokeIdle Desk — Gerenciador de contas para Windows">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="PokeIdle Desk — Suas contas em um só lugar">
-  <meta name="twitter:description" content="Organize suas contas do PokeIdle em um só painel com categorias, sessões integradas, painel de farming e ferramentas em tempo real.">
+  <meta name="twitter:title" content="PokeIdle Desk — Gerenciador de contas para Windows">
+  <meta name="twitter:description" content="Abra suas contas do PokeIdle lado a lado no Windows. Compare ouro e XP por hora, consulte o guia de caça e acompanhe cada sessão.">
   <meta name="twitter:image" content="https://kntt9.github.io/pokeidle-desk/assets/og-image.png">
 
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -71,11 +71,11 @@
     <section class="hero" aria-labelledby="titulo">
       <div class="wrap">
         <div class="version"><a href="https://github.com/Kntt9/pokeidle-desk/releases/latest">Versão 1.0.0</a> Windows 10 e 11 · 64 bits</div>
-        <h1 id="titulo">Suas contas,<br><em>um só painel.</em></h1>
-        <p>Organize suas contas do PokeIdle, jogue em grade e acompanhe o rendimento de cada uma em tempo real.</p>
+        <h1 id="titulo">Gerencie suas<br><em>contas do PokeIdle</em></h1>
+        <p>Abra várias contas lado a lado e compare os ganhos de ouro e XP por hora de cada uma.</p>
         <div class="actions">
           <a class="btn primary" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg>Baixar para Windows</a>
-          <a class="btn secondary" href="#telas">Explorar o app <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+          <a class="btn secondary" href="#telas">Ver telas <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
         </div>
         <a href="#planos" class="license"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>Requer chave de ativação</a>
       </div>
@@ -83,25 +83,25 @@
     <section class="wrap gallery" id="telas" aria-label="Telas do aplicativo">
       <div class="tabs" role="tablist" aria-label="Escolher tela">
         <button id="tab-dashboard" role="tab" aria-selected="true" aria-controls="panel" tabindex="0"
-          data-title="Todas as contas" data-desc="Veja quais contas estão abertas e inicie uma sessão pelo cartão."
+          data-title="Todas as contas" data-desc="Abra uma conta pelo cartão ou use “Abrir todas” para iniciar várias sessões."
           data-src="assets/screens/dashboard.webp"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>Contas</button>
         <button id="tab-farming" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
-          data-title="Painel de farming" data-desc="Compare o ouro e a experiência por hora de cada sessão."
+          data-title="Painel de farming" data-desc="Confira o saldo de cada conta e veja qual rende mais ouro por hora."
           data-src="assets/screens/farming.webp"><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg>Farming</button>
         <button id="tab-categories" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
-          data-title="Categorias" data-desc="Separe suas contas por objetivo e filtre a lista."
+          data-title="Categorias" data-desc="Use o filtro de categorias para exibir apenas as contas de farm, por exemplo."
           data-src="assets/screens/categories.webp"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>Categorias</button>
         <button id="tab-guide" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
-          data-title="Onde caçar" data-desc="Consulte o guia sem fechar o painel de contas."
+          data-title="Onde caçar" data-desc="Informe seu nível e o da equipe para consultar locais de caça."
           data-src="assets/screens/guide.webp"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Guia</button>
         <button id="tab-editor" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
           data-title="Personalização" data-desc="Escolha o avatar, a cor e o fundo de cada cartão."
           data-src="assets/screens/editor.webp"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>Aparência</button>
         <button id="tab-settings" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
-          data-title="Configurações" data-desc="Escolha o navegador, o formato da grade e os alertas."
+          data-title="Configurações" data-desc="Escolha entre o navegador integrado e o Chrome para as próximas sessões."
           data-src="assets/screens/settings.webp"><svg class="icon" aria-hidden="true"><use href="#i-tools"/></svg>Ajustes</button>
         <button id="tab-access" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
-          data-title="Acesso ao Desk" data-desc="Crie seu perfil no aplicativo e ative a licença."
+          data-title="Acesso ao Desk" data-desc="Entre com seu usuário do Desk ou selecione “Criar conta” no primeiro acesso."
           data-src="assets/screens/access.webp"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>Acesso</button>
       </div>
       <figure id="panel" role="tabpanel" aria-labelledby="tab-dashboard">
@@ -110,49 +110,49 @@
           <span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Ampliar</span>
         </button>
         <figcaption>
-          <div aria-live="polite"><strong id="caption">Todas as contas</strong><p id="explain">Veja quais contas estão abertas e inicie uma sessão pelo cartão.</p></div>
+          <div aria-live="polite"><strong id="caption">Todas as contas</strong><p id="explain">Abra uma conta pelo cartão ou use “Abrir todas” para iniciar várias sessões.</p></div>
           <div class="arrows"><button data-step="-1" aria-label="Tela anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><span id="counter">1 / 7</span><button data-step="1" aria-label="Próxima tela"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button></div>
         </figcaption>
       </figure>
     </section>
     <section class="wrap block" id="recursos">
       <div class="eyebrow">Recursos</div>
-      <h2>O que dá para fazer no Desk</h2>
+      <h2>Gerenciamento de contas e sessões</h2>
       <div class="features">
         <a href="#telas" data-screen="2">
           <span><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
-          <h3>Contas organizadas</h3>
-          <p>Agrupe por categoria, marque favoritas e reconheça cada conta pelo avatar e pelo fundo em pixel art.</p>
+          <h3>Categorias e favoritos</h3>
+          <p>Separe as contas de farm das de eventos e acesse as favoritas pela barra lateral.</p>
           <small>Ver tela <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></small>
         </a>
         <a href="#telas" data-screen="0">
           <span><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg></span>
-          <h3>Sessões em grade</h3>
-          <p>Acompanhe várias contas lado a lado ou use o modo Foco para se concentrar em uma delas.</p>
+          <h3>Grade e modo Foco</h3>
+          <p>A grade mostra as sessões lado a lado. No modo Foco, uma conta ocupa a tela e as outras continuam abertas.</p>
           <small>Ver tela <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></small>
         </a>
         <a href="#telas" data-screen="1">
           <span><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg></span>
-          <h3>Farming em tempo real</h3>
-          <p>Compare ouro e XP por hora na sessão atual ou consulte o desempenho das últimas 24 horas.</p>
+          <h3>Painel de farming</h3>
+          <p>Compare os ganhos de ouro e XP por hora. O painel mostra a sessão atual ou as últimas 24 horas.</p>
           <small>Ver tela <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></small>
         </a>
         <a href="#telas" data-screen="3">
           <span><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
           <h3>Guia integrado</h3>
-          <p>Descubra onde caçar, consulte a Pokédex e calcule a experiência necessária para o próximo nível.</p>
+          <p>Consulte a Pokédex, encontre áreas de caça para sua equipe e calcule quanto falta para subir de nível.</p>
           <small>Ver tela <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></small>
         </a>
         <a href="#telas" data-screen="4">
           <span><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></span>
-          <h3>Cartões personalizados</h3>
-          <p>Escolha cores e avatares diferentes para distinguir sua conta principal das contas de farm.</p>
+          <h3>Identificação das contas</h3>
+          <p>Personalize o nome, o avatar e o fundo de cada cartão para distinguir as contas na grade.</p>
           <small>Ver tela <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></small>
         </a>
         <a href="#telas" data-screen="5">
           <span><svg class="icon" aria-hidden="true"><use href="#i-tools"/></svg></span>
-          <h3>Ajustes de desempenho</h3>
-          <p>Defina quantas sessões aparecem na grade e reduza o uso de memória dos painéis ocultos.</p>
+          <h3>Preferências de sessão</h3>
+          <p>Escolha o navegador, configure alertas e mantenha o relatório de farming visível enquanto joga.</p>
           <small>Ver tela <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></small>
         </a>
       </div>
@@ -161,44 +161,44 @@
       <div class="wrap block split">
         <div>
           <div class="eyebrow">Como funciona</div>
-          <h2>Do download ao jogo.</h2>
+          <h2>Primeiro acesso</h2>
           <ol>
-            <li><h3>Baixe o executável</h3><p>Abra o PokeIdleDesk.exe no Windows. O aplicativo dispensa instalador.</p></li>
-            <li><h3>Ative sua conta do Desk</h3><p>Escolha “Criar conta” e informe sua chave de ativação. Se já tem uma conta, entre com seu usuário e senha.</p></li>
-            <li><h3>Adicione suas contas do jogo</h3><p>Clique em “Nova conta”, escolha um avatar e abra o cartão para entrar no PokeIdle.</p></li>
+            <li><h3>Baixe o PokeIdle Desk</h3><p>Abra o arquivo PokeIdleDesk.exe no Windows. Não é preciso instalar o aplicativo.</p></li>
+            <li><h3>Ative sua conta do Desk</h3><p>Selecione “Criar conta” e informe a chave de ativação. Se já tem cadastro, use seu usuário e senha do Desk.</p></li>
+            <li><h3>Entre no PokeIdle</h3><p>Clique em “Nova conta”, dê um nome ao cartão e salve. Clique em “Abrir” e faça login no jogo. Repita para cada conta.</p></li>
           </ol>
         </div>
         <div id="planos">
           <svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>
-          <div class="eyebrow">Planos e acesso</div>
-          <h3>Já tem uma chave?</h3>
-          <p>Baixe o Desk e ative sua licença. Se ainda precisa de uma chave, solicite ao administrador do PokeIdle Desk.</p>
+          <div class="eyebrow">Planos</div>
+          <h3>Licença de uso</h3>
+          <p>O download é gratuito. Para usar o aplicativo, solicite uma chave de ativação ao administrador do PokeIdle Desk.</p>
           <a class="btn primary" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg>Baixar para Windows</a>
-          <small>Planos e preços serão divulgados em breve.</small>
+          <small>Os preços dos planos ainda não foram definidos.</small>
         </div>
       </div>
     </section>
     <section class="wrap block split faq" id="faq">
-      <div><div class="eyebrow">Dúvidas</div><h2>Perguntas<br> frequentes.</h2></div>
+      <div><h2>Perguntas<br> frequentes</h2></div>
       <div>
         <details>
-          <summary>Preciso pagar para usar o Desk?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
-          <p>O download é gratuito. Para usar o aplicativo, você precisa de uma chave de ativação válida. Os preços dos planos ainda serão divulgados.</p>
+          <summary>Posso usar o Desk sem uma chave?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>Não. Você pode baixar o arquivo antes de receber a chave, mas precisa dela para ativar sua conta do Desk.</p>
         </details>
         <details>
-          <summary>Como consigo uma chave?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
-          <p>Solicite a chave ao administrador do PokeIdle Desk. Ela é usada na ativação da sua conta do aplicativo.</p>
+          <summary>Minha conta do Desk é a mesma do jogo?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>Não. Use o cadastro do Desk para entrar no aplicativo. Depois, abra o cartão de cada conta e entre no PokeIdle com os dados do jogo.</p>
         </details>
         <details>
           <summary>Quantas contas posso abrir?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
           <p>O número de sessões disponíveis depende do seu plano. O PokeIdle limita cada pessoa a quatro contas e também aplica limites por rede. Consulte as <a href="https://pokeidle.io/terms">regras do jogo</a>.</p>
         </details>
         <details>
-          <summary>O que preciso ter no PC?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <summary>Quais são os requisitos para Windows?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
           <p>Windows 10 ou 11 de 64 bits. As sessões integradas usam o Microsoft Edge WebView2 Runtime. O Desk também oferece a opção de abrir o jogo no Chrome.</p>
         </details>
         <details>
-          <summary>Minhas contas ficam salvas se eu atualizar?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <summary>A atualização mantém minhas contas?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
           <p>Sim, desde que você mantenha os dados locais. Os cartões, as preferências e os perfis de navegação ficam no computador. Entrar no Desk em outro PC não transfere esses dados.</p>
         </details>
         <details>
@@ -209,9 +209,9 @@
     </section>
     <section class="final" id="baixar">
       <div class="wrap">
-        <h2>Leve suas contas<br>para o Desk.</h2>
+        <h2>PokeIdle Desk<br>para Windows</h2>
         <a class="btn primary" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg>Baixar para Windows</a>
-        <p>Windows 10 e 11 · 64 bits · Ativação por chave</p>
+        <p>Windows 10 ou 11 de 64 bits · Requer chave de ativação</p>
       </div>
     </section>
   </main>

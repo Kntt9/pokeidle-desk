@@ -83,7 +83,7 @@ nav a:hover, footer a:hover, .license:hover { color: white; }
 .version a { gap: 8px; padding: 5px 12px; background: #1d1936; border: 1px solid #473774; color: #d3c6ff; border-radius: 99px; font-size: 13px; font-weight: 650; }
 .version a:hover { border-color: var(--accent); }
 .version a::before { content: ""; width: 7px; height: 7px; background: #60f3bb; border-radius: 50%; box-shadow: 0 0 10px #60f3bb80; }
-h1 { font-size: clamp(56px, 5.25vw, 82px); line-height: 1.07; letter-spacing: -.06em; margin: 24px 0 20px; }
+h1 { font-size: clamp(44px, 4.05vw, 66px); line-height: 1.07; letter-spacing: -.06em; margin: 24px 0 20px; }
 h1 em { font-style: normal; color: var(--accent); background: linear-gradient(105deg, #9980ff, #d6a6ff); background-clip: text; -webkit-text-fill-color: transparent; }
 .hero p { max-width: min(44vw, 490px); font-size: clamp(18px, 1.35vw, 20px); color: #cacbe0; text-wrap: pretty; }
 .actions { gap: 14px; margin: 30px 0 16px; }
@@ -185,7 +185,7 @@ footer p { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line
       url("assets/lago.webp") 74% center / 139% auto no-repeat;
   }
   .hero p { max-width: 45vw; font-size: 17px; }
-  h1 { font-size: 6.1vw; }
+  h1 { font-size: 4.75vw; }
   .actions .btn { padding-inline: 16px; font-size: 15px; }
   .features { grid-template-columns: repeat(2, 1fr); }
   .tabs { gap: 2px; }
@@ -202,7 +202,7 @@ footer p { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line
       url("assets/lago.webp") 83% bottom / auto var(--scene) no-repeat;
   }
   .version, .actions { justify-content: center; }
-  h1 { font-size: clamp(40px, 11vw, 60px); margin-block: 20px 16px; }
+  h1 { font-size: clamp(28px, 9.3vw, 56px); margin-block: 20px 16px; }
   .hero p { font-size: 17px; margin-inline: auto; max-width: 440px; text-wrap: balance; }
   .license { margin: 0 auto; }
   .actions { margin-block: 24px 12px; gap: 10px; }
@@ -234,7 +234,7 @@ footer p { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line
   #toggle { margin-left: 6px; width: 32px; }
   .version { font-size: 12px; gap: 10px; }
   .version a { font-size: 12px; }
-  .actions .btn { min-height: 48px; font-size: 14px; padding-inline: 9px; gap: 6px; }
+  .actions .btn { min-height: 48px; font-size: 14px; padding-inline: 8px; gap: 5px; }
   .actions .icon { width: 17px; }
   .license { font-size: 13px; }
   .features { grid-template-columns: 1fr; }
