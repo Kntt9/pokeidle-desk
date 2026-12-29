@@ -14,20 +14,20 @@
   <meta property="og:url" content="https://kntt9.github.io/pokeidle-desk/">
   <meta property="og:title" content="KNT Desk — Gerenciador de contas para Windows">
   <meta property="og:description" content="Abra suas contas do PokeIdle lado a lado no Windows. Compare ouro e XP por hora, consulte o guia de caça e acompanhe cada sessão.">
-  <meta property="og:image" content="https://kntt9.github.io/pokeidle-desk/knt.png">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="1024">
+  <meta property="og:image" content="https://kntt9.github.io/pokeidle-desk/knt-social.png">
+  <meta property="og:image:width" content="960">
+  <meta property="og:image:height" content="540">
   <meta property="og:image:alt" content="KNT Desk — Gerenciador de contas para Windows">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="KNT Desk — Gerenciador de contas para Windows">
   <meta name="twitter:description" content="Abra suas contas do PokeIdle lado a lado no Windows. Compare ouro e XP por hora, consulte o guia de caça e acompanhe cada sessão.">
-  <meta name="twitter:image" content="https://kntt9.github.io/pokeidle-desk/knt.png">
+  <meta name="twitter:image" content="https://kntt9.github.io/pokeidle-desk/knt-social.png">
 
   <link rel="icon" href="knt.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preload" as="image" href="assets/noite.jpg">
+  <link rel="apple-touch-icon" href="knt.png">
+  <link rel="preload" as="image" href="assets/screens/dashboard.webp">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/sora.woff2">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="store.css">
   <script defer src="script.js"></script>
 </head>
 <body id="topo">
@@ -54,12 +54,12 @@
   </svg>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#topo"><img src="knt.png" width="38" height="38" alt="">KNT<span>Desk</span></a>
+      <a class="brand" href="#topo"><span class="mark"><img src="knt.png" width="64" height="64" alt="KNT"></span> Desk</a>
       <nav id="menu" aria-label="Principal">
         <a href="#telas">Telas</a>
         <a href="#recursos">Recursos</a>
         <a href="#como-funciona">Como funciona</a>
-        <a href="#planos">Licença</a>
+        <a href="#planos">Planos</a>
         <a href="#faq">Dúvidas</a>
       </nav>
       <a class="btn compact" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Baixar app</a>
@@ -71,13 +71,13 @@
     <section class="hero" aria-labelledby="titulo">
       <div class="wrap">
         <div class="version"><a href="https://github.com/Kntt9/pokeidle-desk/releases/tag/v2.0.3">Versão 2.0.3</a> Windows 10 e 11 · 64 bits</div>
-        <h1 id="titulo">Suas contas, <em>lado a lado.</em></h1>
-        <p>Gerencie suas contas do PokeIdle em uma só janela. Compare ouro e XP por hora e veja onde caçar com o /hunt.</p>
+        <h1 id="titulo">Suas contas<span class="dot">.</span><br><em>Uma janela.</em></h1>
+        <p>Organize suas contas do PokeIdle, compare ouro e XP por hora e descubra onde caçar com o /hunt.</p>
         <div class="actions">
           <a class="btn primary" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg>Baixar para Windows</a>
-          <a class="btn secondary" href="#planos"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>Obter chave</a>
+          <a class="btn secondary" href="https://discord.gg/GAkKgSV7Eq"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>Comprar no Discord</a>
         </div>
-        <a href="#planos" class="license">Download gratuito <span>•</span> Requer chave de ativação</a>
+        <a href="#planos" class="license">O download é gratuito. Para usar, você precisa de uma chave.</a>
       </div>
     </section>
     <section class="wrap gallery" id="telas" aria-label="Telas do aplicativo">
@@ -118,7 +118,7 @@
     </div>
     <section class="wrap block" id="recursos">
       <div class="eyebrow">Recursos</div>
-      <h2>Acompanhe cada sessão</h2>
+      <h2>Seu farm, conta por conta.</h2>
       <div class="cards">
         <a href="#telas" data-screen="0"><span><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><h3>Grade e modo Foco</h3><p>Veja as sessões em grade. Para jogar em uma delas, use o modo Foco e mantenha as outras abertas.</p><b>Ver contas<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
         <a href="#telas" data-screen="1"><span><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg></span><h3>Ouro e XP por hora</h3><p>Compare o rendimento de cada conta no painel de farming. Veja a sessão atual ou as últimas 24 horas.</p><b>Ver painel<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
@@ -126,7 +126,7 @@
       </div>
       <p class="rules">O PokeIdle permite até quatro contas por pessoa e aplica limites por rede. <a href="https://pokeidle.io/terms">Confira as regras do jogo</a>.</p>
     </section>
-    <section class="wrap split block" id="como-funciona">
+    <section class="wrap block" id="como-funciona">
       <div>
         <div class="eyebrow">Como funciona</div><h2>Primeiro acesso</h2>
         <ol>
@@ -135,20 +135,34 @@
           <li><h3>Conecte suas contas do jogo</h3><p>Na biblioteca, escolha PokeIdle e clique em “Nova conta”. Selecione “Abrir” no cartão e entre no PokeIdle.</p></li>
         </ol>
       </div>
-      <div id="planos">
-        <div class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg> Licença</div>
-        <h2>Precisa de uma chave?</h2>
-        <p>Peça ao administrador do Desk as instruções para receber sua chave de ativação em particular.</p>
-          <p>Para renovar, entre no mesmo cadastro, selecione “Usar uma key” e informe a nova chave. Se o limite de contas for o mesmo, os dias se somam ao tempo restante.</p>
-        <a class="btn primary" id="contact" href="https://github.com/Kntt9/pokeidle-desk/issues/new?title=Chave%20de%20ativa%C3%A7%C3%A3o%20do%20KNT%20Desk&amp;body=Ol%C3%A1!%20Quero%20ativar%20o%20KNT%20Desk.%20Como%20posso%20combinar%20o%20recebimento%20da%20chave%20em%20particular%3F"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Solicitar chave pelo GitHub</a>
-        <small>Entre no GitHub e envie a mensagem pronta. O pedido é público. Não inclua dados pessoais, senhas ou chaves.</small>
+    </section>
+    <section class="wrap block" id="planos">
+      <div class="storehead"><div><div class="eyebrow">KNT Store</div><h2>Planos e licenças</h2></div><p>Consulte os preços e prazos no Discord. A chave ativa sua conta do KNT Desk.</p></div>
+      <div class="offers">
+        <article><span class="state">Disponível</span><h3>Licença do Desk</h3>
+          <p>Escolha o período de acesso e o limite de janelas por PC na loja.</p>
+          <ul><li>Perfis separados para suas contas</li><li>Grade, modo Foco e painel de farming</li><li>Guia e /hunt no navegador interno</li></ul>
+          <a id="contact" class="btn primary" href="https://discord.gg/GAkKgSV7Eq">Ver planos no Discord ↗</a>
+        </article>
+        <article class="future"><span class="state">Em planejamento</span><h3>Premium <span aria-hidden="true">♛</span></h3>
+          <p>Um adicional para quem quer usar o Sniper e o Refil com a licença do Desk.</p>
+          <ul><li>Compra automática com regras do Sniper</li><li>Reposição automática de itens</li></ul>
+          <p class="notice">O adicional ainda não está à venda. A versão atual continua sem mudanças.</p>
+        </article>
       </div>
+      <a class="shop" href="https://discord.gg/GAkKgSV7Eq"><img src="knt-store.png" loading="lazy" width="1200" height="400" alt="KNT Store — compre direto pelo Discord"><span>Entrar na loja ↗</span></a>
     </section>
     <section class="wrap block split" id="faq">
       <div><div class="eyebrow">Dúvidas</div><h2>Perguntas frequentes</h2></div>
       <div><details name="faq">
-          <summary>Posso usar o Desk sem uma chave?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
-          <p>Não. Você pode baixar o arquivo antes de receber a chave, mas precisa dela para ativar sua conta do Desk. <a href="#planos">Veja como pedir a chave</a>.</p>
+          <summary>Como compro uma chave?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>Entre na <a href="https://discord.gg/GAkKgSV7Eq">KNT Store no Discord</a>, escolha um plano disponível e siga as instruções de compra. Guarde a chave em particular.</p>
+        </details>
+        <details><summary>Posso somar os dias de outra chave?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>Sim. Na tela de entrada, use o mesmo cadastro e selecione “Usar uma key”. Uma chave nova com o mesmo limite de janelas soma os dias ao tempo restante.</p>
+        </details>
+        <details><summary>Posso usar o Desk sem uma chave?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>Não. Você pode baixar o arquivo antes de receber a chave, mas precisa dela para ativar sua conta do Desk. <a href="#planos">Veja como comprar a chave</a>.</p>
         </details>
         <details name="faq">
           <summary>Minha conta do Desk é a mesma do jogo?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
@@ -181,18 +195,18 @@
     </section>
     <section id="baixar">
       <div class="wrap">
-        <h2>Abra suas contas no Desk</h2>
+        <h2>Tudo pronto para jogar?</h2>
         <p>Windows 10 e 11 de 64 bits · Requer chave de ativação</p>
         <div class="actions">
           <a class="btn primary" href="https://github.com/Kntt9/pokeidle-desk/releases/latest/download/PokeIdleDesk.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg>Baixar para Windows</a>
-          <a class="btn secondary" href="#planos"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>Obter chave</a>
+          <a class="btn secondary" href="https://discord.gg/GAkKgSV7Eq"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>Comprar no Discord</a>
         </div>
       </div>
     </section>
   </main>
   <footer class="wrap">
     <div>
-      <a class="brand" href="#topo"><img src="knt.png" width="38" height="38" alt="">KNT<span>Desk</span></a>
+      <a class="brand" href="#topo"><span class="mark"><img src="knt.png" width="64" height="64" alt="KNT"></span> Desk</a>
       <a href="#topo">Voltar ao topo ↑</a>
       <a href="https://github.com/Kntt9/pokeidle-desk/releases">Todas as versões</a>
       <a href="https://github.com/Kntt9/pokeidle-desk"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
@@ -211,5 +225,3 @@
   </dialog>
 </body>
 </html>
-
-
