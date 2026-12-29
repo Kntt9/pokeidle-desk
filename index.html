@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PokeIdle Desk — Gerenciador de contas para Windows</title>
+  <title>KNT Desk — Gerenciador de contas para Windows</title>
   <meta name="description" content="Abra suas contas do PokeIdle lado a lado no Windows. Compare ouro e XP por hora, consulte o guia de caça e acompanhe cada sessão.">
   <meta name="theme-color" content="#090a14">
   <link rel="canonical" href="https://kntt9.github.io/pokeidle-desk/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="PokeIdle Desk">
+  <meta property="og:site_name" content="KNT Desk">
   <meta property="og:url" content="https://kntt9.github.io/pokeidle-desk/">
-  <meta property="og:title" content="PokeIdle Desk — Gerenciador de contas para Windows">
+  <meta property="og:title" content="KNT Desk — Gerenciador de contas para Windows">
   <meta property="og:description" content="Abra suas contas do PokeIdle lado a lado no Windows. Compare ouro e XP por hora, consulte o guia de caça e acompanhe cada sessão.">
-  <meta property="og:image" content="https://kntt9.github.io/pokeidle-desk/assets/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PokeIdle Desk — Gerenciador de contas para Windows">
+  <meta property="og:image" content="https://kntt9.github.io/pokeidle-desk/knt.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="KNT Desk — Gerenciador de contas para Windows">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="PokeIdle Desk — Gerenciador de contas para Windows">
+  <meta name="twitter:title" content="KNT Desk — Gerenciador de contas para Windows">
   <meta name="twitter:description" content="Abra suas contas do PokeIdle lado a lado no Windows. Compare ouro e XP por hora, consulte o guia de caça e acompanhe cada sessão.">
-  <meta name="twitter:image" content="https://kntt9.github.io/pokeidle-desk/assets/og-image.png">
+  <meta name="twitter:image" content="https://kntt9.github.io/pokeidle-desk/knt.png">
 
-  <link rel="icon" href="assets/desk.svg" type="image/svg+xml">
+  <link rel="icon" href="knt.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" as="image" href="assets/noite.jpg">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/sora.woff2">
@@ -54,7 +54,7 @@
   </svg>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#topo"><img src="assets/desk.svg" width="38" height="38" alt="">PokeIdle<span>Desk</span></a>
+      <a class="brand" href="#topo"><img src="knt.png" width="38" height="38" alt="">KNT<span>Desk</span></a>
       <nav id="menu" aria-label="Principal">
         <a href="#telas">Telas</a>
         <a href="#recursos">Recursos</a>
@@ -70,7 +70,7 @@
     <div class="sky">
     <section class="hero" aria-labelledby="titulo">
       <div class="wrap">
-        <div class="version"><a href="https://github.com/Kntt9/pokeidle-desk/releases/tag/v2.0.1">Versão 2.0.1</a> Windows 10 e 11 · 64 bits</div>
+        <div class="version"><a href="https://github.com/Kntt9/pokeidle-desk/releases/tag/v2.0.2">Versão 2.0.2</a> Windows 10 e 11 · 64 bits</div>
         <h1 id="titulo">Suas contas, <em>lado a lado.</em></h1>
         <p>Gerencie suas contas do PokeIdle em uma só janela. Compare ouro e XP por hora e veja onde caçar com o /hunt.</p>
         <div class="actions">
@@ -122,7 +122,7 @@
       <div class="cards">
         <a href="#telas" data-screen="0"><span><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><h3>Grade e modo Foco</h3><p>Veja as sessões em grade. Para jogar em uma delas, use o modo Foco e mantenha as outras abertas.</p><b>Ver contas<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
         <a href="#telas" data-screen="1"><span><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg></span><h3>Ouro e XP por hora</h3><p>Compare o rendimento de cada conta no painel de farming. Veja a sessão atual ou as últimas 24 horas.</p><b>Ver painel<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
-        <a href="#telas" data-screen="3"><span><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><h3>Guia de caça e /hunt</h3><p>Consulte sugestões de caça para o seu nível e o da sua equipe. No modo Integrado, o /hunt já vem ativo.</p><b>Ver guia<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
+        <a href="#telas" data-screen="3"><span><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><h3>Guia de caça e /hunt</h3><p>Consulte sugestões de caça para o seu nível e o da sua equipe. O /hunt já vem ativo em cada perfil.</p><b>Ver guia<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
       </div>
       <p class="rules">O PokeIdle permite até quatro contas por pessoa e aplica limites por rede. <a href="https://pokeidle.io/terms">Confira as regras do jogo</a>.</p>
     </section>
@@ -132,14 +132,15 @@
         <ol>
           <li><h3>Baixe e abra o Desk</h3><p>Abra o arquivo PokeIdleDesk.exe no Windows. Não precisa instalar.</p></li>
           <li><h3>Ative sua conta do Desk</h3><p>Selecione <a href="#telas" data-screen="6">Criar conta</a> e informe sua chave. Já tem cadastro? Entre com seu usuário e senha do Desk.</p></li>
-          <li><h3>Conecte suas contas do jogo</h3><p>No modo Integrado, clique em “Nova conta”. Selecione “Abrir” no cartão e entre no PokeIdle.</p></li>
+          <li><h3>Conecte suas contas do jogo</h3><p>Na biblioteca, escolha PokeIdle e clique em “Nova conta”. Selecione “Abrir” no cartão e entre no PokeIdle.</p></li>
         </ol>
       </div>
       <div id="planos">
         <div class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg> Licença</div>
         <h2>Precisa de uma chave?</h2>
         <p>Peça ao administrador do Desk as instruções para receber sua chave de ativação em particular.</p>
-        <a class="btn primary" id="contact" href="https://github.com/Kntt9/pokeidle-desk/issues/new?title=Chave%20de%20ativa%C3%A7%C3%A3o%20do%20PokeIdle%20Desk&amp;body=Ol%C3%A1!%20Quero%20ativar%20o%20PokeIdle%20Desk.%20Como%20posso%20combinar%20o%20recebimento%20da%20chave%20em%20particular%3F"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Solicitar chave pelo GitHub</a>
+          <p>Para renovar, entre no mesmo cadastro, selecione “Usar uma key” e informe a nova chave. Se o limite de contas for o mesmo, os dias se somam ao tempo restante.</p>
+        <a class="btn primary" id="contact" href="https://github.com/Kntt9/pokeidle-desk/issues/new?title=Chave%20de%20ativa%C3%A7%C3%A3o%20do%20KNT%20Desk&amp;body=Ol%C3%A1!%20Quero%20ativar%20o%20KNT%20Desk.%20Como%20posso%20combinar%20o%20recebimento%20da%20chave%20em%20particular%3F"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Solicitar chave pelo GitHub</a>
         <small>Entre no GitHub e envie a mensagem pronta. O pedido é público. Não inclua dados pessoais, senhas ou chaves.</small>
       </div>
     </section>
@@ -159,11 +160,11 @@
         </details>
         <details name="faq">
           <summary>Quais são os requisitos para Windows?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
-          <p>Windows 10 ou 11 de 64 bits. As sessões integradas usam o Microsoft Edge WebView2 Runtime. O Desk também oferece a opção de abrir o jogo no Chrome.</p>
+          <p>Windows 10 ou 11 de 64 bits. As sessões integradas usam o Microsoft Edge WebView2 Runtime. O jogo abre sempre no navegador interno.</p>
         </details>
         <details name="faq">
           <summary>Preciso instalar o /hunt?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
-          <p>No modo Integrado, o Desk ativa o /hunt ao abrir cada conta, inclusive as que você já tinha. Para conferir, clique nos três pontos da sessão e abra “Extensões”. Se precisar, clique em “Reparar” para reinstalar e recarregar o jogo. No Chrome externo, clique com o botão direito no cartão, escolha “Instalar /hunt no Chrome” e confirme na <a href="https://chromewebstore.google.com/detail/hunt-for-pokeidle/mhnplloljgchpfpcpbhmcokmnefodjnh">Chrome Web Store</a>.</p>
+          <p>No modo Integrado, o Desk ativa o /hunt ao abrir cada conta, inclusive as que você já tinha. Para conferir, clique nos três pontos da sessão e abra “Extensões”. Se precisar, clique em “Reparar” para reinstalar e recarregar o jogo. O <a href="https://chromewebstore.google.com/detail/hunt-for-pokeidle/mhnplloljgchpfpcpbhmcokmnefodjnh">/hunt for PokeIdle</a> já acompanha o aplicativo.</p>
         </details>
         <details name="faq">
           <summary>Onde encontro o chat?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
@@ -175,7 +176,7 @@
         </details>
         <details name="faq">
           <summary>O Desk é oficial do PokeIdle?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
-          <p>O PokeIdle Desk é um aplicativo independente, sem vínculo com os desenvolvedores do jogo.</p>
+          <p>O KNT Desk é um aplicativo independente, sem vínculo com os desenvolvedores do jogo.</p>
         </details></div>
     </section>
     <section id="baixar">
@@ -191,12 +192,12 @@
   </main>
   <footer class="wrap">
     <div>
-      <a class="brand" href="#topo"><img src="assets/desk.svg" width="38" height="38" alt="">PokeIdle<span>Desk</span></a>
+      <a class="brand" href="#topo"><img src="knt.png" width="38" height="38" alt="">KNT<span>Desk</span></a>
       <a href="#topo">Voltar ao topo ↑</a>
       <a href="https://github.com/Kntt9/pokeidle-desk/releases">Todas as versões</a>
       <a href="https://github.com/Kntt9/pokeidle-desk"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
     </div>
-    <p>© <span id="ano">2026</span> PokeIdle Desk. Aplicativo independente, sem vínculo com PokeIdle, Nintendo, Game Freak ou The Pokémon Company. As marcas pertencem a seus respectivos proprietários.</p>
+    <p>© <span id="ano">2026</span> KNT Desk. Aplicativo independente, sem vínculo com PokeIdle, Nintendo, Game Freak ou The Pokémon Company. As marcas pertencem a seus respectivos proprietários.</p>
   </footer>
   <dialog aria-labelledby="full-title">
     <div class="toolbar">
@@ -210,3 +211,4 @@
   </dialog>
 </body>
 </html>
+
