@@ -25,10 +25,10 @@
 
   <link rel="icon" href="knt.png" type="image/png">
   <link rel="apple-touch-icon" href="knt.png">
-  <link rel="preload" as="image" href="assets/screens/dashboard.webp">
+  <link rel="preload" as="image" href="assets/screens/dashboard.png">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/sora.woff2">
-  <link rel="stylesheet" href="store.css">
-  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="store.css?v=205">
+  <script defer src="script.js?v=205"></script>
 </head>
 <body id="topo">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -70,7 +70,7 @@
     <div class="sky">
     <section class="hero" aria-labelledby="titulo">
       <div class="wrap">
-        <div class="version"><a href="https://github.com/Kntt9/pokeidle-desk/releases/tag/v2.0.4">Versão 2.0.4</a> Windows 10 e 11 · 64 bits</div>
+        <div class="version"><a href="https://github.com/Kntt9/pokeidle-desk/releases/tag/v2.0.5">Versão 2.0.5</a> Windows 10 e 11 · 64 bits</div>
         <h1 id="titulo">Suas contas<span class="dot">.</span><br><em>Uma janela.</em></h1>
         <p>Organize suas contas do PokeIdle, compare ouro e XP por hora e descubra onde caçar com o /hunt.</p>
         <div class="actions">
@@ -84,36 +84,40 @@
       <div class="tabs" role="tablist" aria-label="Escolher tela">
         <button id="tab-dashboard" role="tab" aria-selected="true" aria-controls="panel" tabindex="0"
           data-title="Todas as contas" data-desc="Abra uma conta pelo cartão ou use “Abrir todas” para iniciar várias sessões."
-          data-src="assets/screens/dashboard.webp"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>Contas</button>
+          data-src="assets/screens/dashboard.png"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>Contas</button>
         <button id="tab-farming" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
           data-title="Painel de farming" data-desc="Compare ouro e XP por hora. Os dados são de exemplo. O jogo permite até quatro contas por pessoa."
-          data-src="assets/screens/farming.webp"><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg>Farming</button>
+          data-src="assets/screens/farming.png"><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg>Farming</button>
         <button id="tab-categories" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
           data-title="Categorias" data-desc="Use o filtro de categorias para exibir apenas as contas de farm, por exemplo."
-          data-src="assets/screens/categories.webp"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>Categorias</button>
-        <button id="tab-guide" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
-          data-title="Onde caçar" data-desc="Informe seu nível e o da equipe para consultar locais de caça."
-          data-src="assets/screens/guide.webp"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Guia</button>
+          data-src="assets/screens/categories.png"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>Categorias</button>
+        <button id="tab-summary" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
+          data-title="Resumo das contas" data-desc="Compare nível, progresso e saldo de ouro sem trocar de janela."
+          data-src="assets/screens/summary.png"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Resumo</button>
         <button id="tab-editor" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
           data-title="Personalização" data-desc="Escolha o avatar, a cor e o fundo de cada cartão."
-          data-src="assets/screens/editor.webp"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>Aparência</button>
+          data-src="assets/screens/editor.png"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>Aparência</button>
         <button id="tab-settings" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
-          data-title="Configurações" data-desc="Ajuste o limite de FPS e o consumo de memória das sessões em segundo plano."
-          data-src="assets/screens/settings.webp"><svg class="icon" aria-hidden="true"><use href="#i-tools"/></svg>Ajustes</button>
+          data-title="Configurações" data-desc="Escolha o layout das sessões, ajuste o zoom e confira a prévia da grade."
+          data-src="assets/screens/settings.png"><svg class="icon" aria-hidden="true"><use href="#i-tools"/></svg>Ajustes</button>
         <button id="tab-access" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
           data-title="Acesso ao Desk" data-desc="Entre com seu usuário do Desk ou selecione “Criar conta” no primeiro acesso."
-          data-src="assets/screens/access.webp"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>Acesso</button>
+          data-src="assets/screens/access.png"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>Acesso</button>
+        <button id="tab-premium" role="tab" aria-selected="false" aria-controls="panel" tabindex="-1"
+          data-title="Sniper e Refil" data-desc="Consulte o Mercado e monte regras. O Premium libera compras e reposições automáticas."
+          data-src="assets/screens/premium.png"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>Premium</button>
       </div>
       <figure id="panel" role="tabpanel" aria-labelledby="tab-dashboard">
         <button class="preview" aria-label="Ampliar tela">
-          <span class="capture" data-view="0"><img id="shot" src="assets/screens/dashboard.webp" width="1400" height="860" draggable="false" fetchpriority="high" alt="Todas as contas"><span class="covers" aria-hidden="true"></span></span>
+          <span class="capture" data-view="0"><img id="shot" src="assets/screens/dashboard.png" width="1400" height="820" draggable="false" fetchpriority="high" alt="Todas as contas"></span>
           <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg><span>Ampliar</span></span>
         </button>
         <figcaption>
           <div aria-live="polite"><strong id="caption">Todas as contas</strong><p id="explain">Abra uma conta pelo cartão ou use “Abrir todas” para iniciar várias sessões.</p></div>
-          <div class="arrows"><button data-step="-1" aria-label="Tela anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><span id="counter">1 / 7</span><button data-step="1" aria-label="Próxima tela"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button></div>
+          <div class="arrows"><button data-step="-1" aria-label="Tela anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><span id="counter">1 / 8</span><button data-step="1" aria-label="Próxima tela"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button></div>
         </figcaption>
       </figure>
+      <small class="demo-note">KNT Desk 2.0.5 · Capturas com contas e dados de demonstração</small>
     </section>
     </div>
     <section class="wrap block" id="recursos">
@@ -122,7 +126,7 @@
       <div class="cards">
         <a href="#telas" data-screen="0"><span><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><h3>Grade e modo Foco</h3><p>Veja as sessões em grade. Para jogar em uma delas, use o modo Foco e mantenha as outras abertas.</p><b>Ver contas<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
         <a href="#telas" data-screen="1"><span><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg></span><h3>Ouro e XP por hora</h3><p>Compare o rendimento de cada conta no painel de farming. Veja a sessão atual ou as últimas 24 horas.</p><b>Ver painel<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
-        <a href="#telas" data-screen="3"><span><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><h3>Guia de caça e /hunt</h3><p>Consulte sugestões de caça para o seu nível e o da sua equipe. O /hunt já vem ativo em cada perfil.</p><b>Ver guia<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
+        <a href="#telas" data-screen="3"><span><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><h3>Guia de caça e /hunt</h3><p>Confira o local de caça no resumo. Abra o /hunt na seção Equipe do jogo para comparar opções.</p><b>Ver resumo<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></b></a>
       </div>
       <p class="rules">O PokeIdle permite até quatro contas por pessoa e aplica limites por rede. <a href="https://pokeidle.io/terms">Confira as regras do jogo</a>.</p>
     </section>
@@ -144,10 +148,10 @@
           <ul><li>Perfis separados para suas contas</li><li>Grade, modo Foco e painel de farming</li><li>Guia e /hunt no navegador interno</li></ul>
           <a id="contact" class="btn primary" href="https://discord.gg/GAkKgSV7Eq">Ver planos no Discord ↗</a>
         </article>
-        <article class="future"><span class="state">Em planejamento</span><h3>Premium <span aria-hidden="true">♛</span></h3>
-          <p>Um adicional para quem quer usar o Sniper e o Refil com a licença do Desk.</p>
+        <article class="premium"><span class="state">Adicional vitalício</span><h3>Premium <span aria-hidden="true">♛</span></h3>
+          <p>Ative uma vez na sua conta. Para usar o Premium, mantenha a licença do Desk ativa.</p>
           <ul><li>Compra automática com regras do Sniper</li><li>Reposição automática de itens</li></ul>
-          <p class="notice">O adicional ainda não está à venda. A versão atual continua sem mudanças.</p>
+          <a class="btn secondary" href="https://discord.gg/GAkKgSV7Eq">Consultar Premium no Discord ↗</a>
         </article>
       </div>
       <a class="shop" href="https://discord.gg/GAkKgSV7Eq"><img src="knt-store.png" loading="lazy" width="1200" height="400" alt="KNT Store — compre direto pelo Discord"><span>Entrar na loja ↗</span></a>
@@ -157,6 +161,12 @@
       <div><details name="faq">
           <summary>Como compro uma chave?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
           <p>Entre na <a href="https://discord.gg/GAkKgSV7Eq">KNT Store no Discord</a>, escolha um plano disponível e siga as instruções de compra. Guarde a chave em particular.</p>
+        </details>
+        <details><summary>Como ativo o Premium?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>Entre na conta que vai receber o adicional. Abra “Minha conta”, selecione “Ativar Premium” e cole a chave PRM-. Cada chave ativa uma única conta. O Premium não altera os dias nem o limite de janelas da licença.</p>
+        </details>
+        <details><summary>A chave vence antes de eu usar?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+          <p>Não. A contagem dos dias começa na ativação. Uma chave de renovação compatível soma dias ao saldo atual.</p>
         </details>
         <details><summary>Posso somar os dias de outra chave?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
           <p>Sim. No Desk, abra Minha conta e selecione “Renovar chave”. Uma chave nova com o mesmo limite de janelas soma os dias ao tempo restante.</p>
@@ -221,7 +231,7 @@
       <button id="zoom" aria-pressed="false" aria-label="Ver em tamanho real" title="Ver em tamanho real"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
       <button id="close" autofocus aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
     </div>
-    <div class="full-image"><span class="capture" data-view="0"><img id="full" draggable="false" alt=""><span class="covers" aria-hidden="true"></span></span></div>
+    <div class="full-image"><span class="capture" data-view="0"><img id="full" draggable="false" alt=""></span></div>
   </dialog>
 </body>
 </html>
