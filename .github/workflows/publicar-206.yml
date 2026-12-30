@@ -1,0 +1,26 @@
+name: Publicar KNT Desk 2.0.6
+on:
+  push:
+    branches: [release/knt-2.0.6]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    if: github.repository == 'Kntt9/pokeidle-desk' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Conferir e liberar a versão
+        working-directory: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: Kntt9/pokeidle-desk
+        run: |
+          set -eu
+          sha256sum --check SHA256SUMS.txt
+          test "$(gh release view --json tagName -q .tagName)" = v2.0.5
+          gh release create v2.0.6 PokeIdleDesk.exe WebView2-LICENSE.txt WebView2-NOTICE.txt --target 53bac529be18616becf39e4cfa50b010396826cf --draft --title "KNT Desk 2.0.6" --notes-file notas.md
+          test "$(gh release view v2.0.6 --json assets -q '.assets | length')" = 3
+          gh release edit v2.0.6 --draft=false --latest
