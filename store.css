@@ -94,7 +94,7 @@ body:has(dialog[open]) {overflow:hidden}
 .eyebrow {gap:9px;letter-spacing:.13em;font-weight:750;text-transform:uppercase;font-size:13px;margin-bottom:14px}
 .eyebrow:before {content:"";display:block;width:9px;height:9px;background:var(--accent);box-shadow:4px 4px #573d8c;margin:0 6px 4px 0}
 .cards,.split,ol {display:grid;gap:20px}
-.cards {grid-template-columns:repeat(3,1fr);margin-top:35px}
+.cards {grid-template-columns:repeat(4,minmax(0,1fr));margin-top:35px}
 .cards a,#planos {display:flex;align-items:flex-start;flex-direction:column;border-radius:20px;background:linear-gradient(140deg,#17182a,#10111e);border:1px solid var(--line);padding:clamp(22px,2.2vw,34px)}
 .cards a:hover {border-color:#795bd0}
 .cards a>span {background:#281f47;display:grid;place-items:center;border-radius:12px;width:48px;height:48px;margin-bottom:25px}
@@ -142,7 +142,7 @@ footer p {font-size:13px;padding-top:15px}
   nav a {padding:13px 0}
   .tabs button {padding:10px}
   .split {gap:5%}
-  .cards {gap:12px}
+  .cards {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .cards a {padding:20px}
   .block {padding:65px 0}
   .hero p {max-width:560px}
